@@ -128,3 +128,30 @@ footer {
     color: #0b0e14;
     transform: translateY(-3px);
 }
+
+
+#contact {
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #252b36;
+}
+
+#contact h2 {
+    font-size: clamp(28px, 5vw, 48px);
+    margin: 20px 0;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    border: 1px solid #64ffda;
+    border-radius: 8px;
+    color: #64ffda;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #64ffda;
+    color: #0b0e14;
+}
