@@ -128,3 +128,20 @@ footer {
     color: #0b0e14;
     transform: translateY(-3px);
 }
+
+/* Adding version 3 error code  */
+
+/* Version 3.0 - Experimental redesign */
+
+body {
+    background: white;
+    color: white;
+}
+
+.hero {
+    display: none;
+}
+
+.skills {
+    display: none;
+}
