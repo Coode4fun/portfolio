@@ -102,3 +102,29 @@ footer {
     color: #a1a1aa;
     text-align: center;
 }
+
+.skills {
+    margin-bottom: 80px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.skill-list span {
+    background: #131821;
+    border: 1px solid #252b36;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skill-list span:hover {
+    background: #64ffda;
+    color: #0b0e14;
+    transform: translateY(-3px);
+}
