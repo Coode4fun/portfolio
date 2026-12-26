@@ -1,3 +1,23 @@
+:root {
+    --background: #0b0e14;
+    --text: #f5f5f5;
+    --secondary: #a1a1aa;
+    --accent: #64ffda;
+    --card: #131821;
+    --border: #252b36;
+}
+
+body.light {
+    --background: #f8fafc;
+    --text: #0f172a;
+    --secondary: #475569;
+    --accent: #087864;
+    --card: #ffffff;
+    --border: #dbe2ea;
+}
+
+
+
 * {
     margin: 0;
     padding: 0;
@@ -154,4 +174,77 @@ footer {
 .contact-btn:hover {
     background: #64ffda;
     color: #0b0e14;
+}
+
+
+body {
+    background: var(--background);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+a {
+    color: var(--text);
+}
+
+p, footer {
+    color: var(--secondary);
+}
+
+span, .label {
+    color: var(--accent);
+}
+
+article, .skill-list span {
+    background: var(--card);
+    border-color: var(--border);
+}
+
+article:hover {
+    border-color: var(--accent);
+}
+
+footer, #contact {
+    border-color: var(--border);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#theme-toggle {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+#theme-toggle:hover {
+    background: var(--accent);
+    color: var(--background);
+}
+
+.contact-btn {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.contact-btn:hover,
+.skill-list span:hover {
+    background: var(--accent);
+    color: var(--background);
+}
+
+@media (max-width: 480px) {
+    .nav-actions {
+        gap: 10px;
+    }
+
+    #theme-toggle {
+        padding: 8px;
+        font-size: 12px;
+    }
 }
