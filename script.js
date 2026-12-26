@@ -18,8 +18,8 @@ function applyTheme(theme) {
 
     themeButton.textContent =
         theme === "light"
-            ? "☾ Dark Mode"
-            : "☀ Light Mode";
+            ? "☾ Dark Theme"
+            : "☀ Light Theme";
 }
 
 const savedTheme = localStorage.getItem("theme") || "dark";
